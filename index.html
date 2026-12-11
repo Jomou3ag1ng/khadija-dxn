@@ -3,12 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Khadija DXN</title>
+<title>خديجة DXN</title>
 <meta name="description" content="دليل خديجة لمنتجات DXN بثلاث لغات (العربية والدارجة والفرنسية): المكونات، ومستوى الدليل العلمي مع مصادر PubMed، وطريقة الاستعمال والاحتياطات. دليل مستقل وغير رسمي.">
 <meta name="theme-color" content="#17145A">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%233B36B0'/%3E%3Cg fill='%23fff'%3E%3Crect x='9' y='9' width='14' height='14'/%3E%3Crect x='9' y='9' width='14' height='14' transform='rotate(45 16 16)'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2317145A'/%3E%3Cpath fill='%23fff' d='M6.37 25.5V25.25H6.47Q7.39 25.25 7.94 24.69Q8.5 24.13 8.5 23.22V8.78Q8.5 7.87 7.94 7.31Q7.39 6.75 6.47 6.75H6.37V6.5H14.15V6.75H14.05Q13.14 6.75 12.58 7.31Q12.02 7.87 12.02 8.78V15.06L18.51 9.19Q19.55 8.25 19.55 7.5Q19.55 6.75 18.38 6.75H18.36V6.5H23.73V6.75Q23.22 6.78 22.52 6.98Q21.83 7.18 21.14 7.5Q20.46 7.82 19.98 8.25L14.61 13.19L23.6 23.98Q24.06 24.54 24.59 24.89Q25.12 25.25 25.63 25.25V25.5H18.13V25.25Q19.19 25.25 19.46 24.83Q19.72 24.41 19.17 23.75L12.02 15.19V23.22Q12.02 24.13 12.58 24.69Q13.14 25.25 14.05 25.25H14.15V25.5Z'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/rakkas-arabic.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-:root{--ink:#1B1A3A;--muted:#5A5D7C;--paper:#F5F5FB;--card:#fff;--line:#E2E3EF;--maj:#3B36B0;--maj-deep:#2C2891;--maj-tint:#EEEDFC;--maj-edge:#C9C6F0;--night:#17145A;--mint:#1E7A55;--saf:#8A5A00;--glow:#F6C453;--har:#B3261E;--wa:#1DA851;--wa-deep:#168A43;--lift:0 0 0 1px rgba(27,26,58,.06),0 1px 2px rgba(27,26,58,.05),0 12px 28px -18px rgba(27,26,58,.3);--ease:cubic-bezier(.16,1,.3,1);interpolate-size:allow-keywords}
+/* Display type. Rakkas, a calligraphic Arabic face, sets the Arabic title and wordmark; Gloock sets their French versions. */
+/* shortcut: Rakkas is cut down to the Arabic alphabet plus "DXN"; refetch it from Google Fonts with &text= if a title gains other characters. */
+@font-face{font-family:Rakkas;src:url(fonts/rakkas-arabic.woff2) format("woff2");font-display:swap;unicode-range:U+20,U+44,U+4E,U+58,U+A0,U+60C,U+61B,U+61F,U+621-63A,U+640-64A,U+653-655}
+@font-face{font-family:Gloock;src:url(fonts/gloock-400-latin.woff2) format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+/* Until Gloock arrives, Georgia stands in at Gloock's width and line metrics, so the title does not jump when it swaps. */
+@font-face{font-family:"Gloock fallback";src:local("Georgia"),local("Noto Serif"),local("Times New Roman");size-adjust:104.1%;ascent-override:93.6%;descent-override:21.6%;line-gap-override:0%}
+:root{--serif:Gloock,"Gloock fallback",Georgia,serif;--arabic:Rakkas,system-ui,"Segoe UI","Noto Naskh Arabic",serif;--ink:#1B1A3A;--muted:#5A5D7C;--paper:#F5F5FB;--card:#fff;--line:#E2E3EF;--maj:#3B36B0;--maj-deep:#2C2891;--maj-tint:#EEEDFC;--maj-edge:#C9C6F0;--night:#17145A;--mint:#1E7A55;--saf:#8A5A00;--glow:#F6C453;--har:#B3261E;--wa:#1DA851;--wa-deep:#168A43;--lift:0 0 0 1px rgba(27,26,58,.06),0 1px 2px rgba(27,26,58,.05),0 12px 28px -18px rgba(27,26,58,.3);--ease:cubic-bezier(.16,1,.3,1);interpolate-size:allow-keywords}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:var(--paper);scrollbar-color:#BDBBE6 var(--paper)}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.6 system-ui,-apple-system,"Segoe UI Variable Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-tap-highlight-color:transparent}
@@ -31,13 +38,17 @@ a:hover{text-decoration-thickness:2px}
 .glass{position:relative;background:rgba(255,255,255,.12);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),inset 0 0 0 1px rgba(255,255,255,.14),0 12px 30px -16px rgba(0,0,0,.55);-webkit-backdrop-filter:blur(14px) saturate(170%);backdrop-filter:blur(14px) saturate(170%)}
 .glass::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(135deg,rgba(255,255,255,.75),rgba(255,255,255,.06) 36%,rgba(255,255,255,0) 64%,rgba(255,255,255,.38));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
 
-/* The scene: a Majorelle night lit from behind the title, with the zellige lattice at its edges. */
-.scene{position:relative;z-index:5;overflow:hidden;color:#fff;border-radius:0 0 2rem 2rem;background:radial-gradient(58% 44% at 50% 46%,rgba(129,116,255,.55),transparent 72%),radial-gradient(40% 34% at 84% 88%,rgba(246,196,83,.32),transparent 72%),radial-gradient(36% 30% at 12% 14%,rgba(67,209,158,.2),transparent 72%),linear-gradient(180deg,#17145A 0%,#241F86 55%,#3B36B0 100%);box-shadow:inset 0 -1px 0 rgba(255,255,255,.14)}
-.scene::before{content:"";position:absolute;inset:0;z-index:-1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' fill='none' stroke='%23fff' stroke-opacity='.17' stroke-width='1.2'%3E%3Cpath d='M28 0 56 28 28 56 0 28ZM8.2 8.2H47.8V47.8H8.2Z'/%3E%3C/svg%3E") center/56px;-webkit-mask-image:radial-gradient(75% 62% at 50% 48%,transparent 30%,#000 100%);mask-image:radial-gradient(75% 62% at 50% 48%,transparent 30%,#000 100%)}
+/* The title card: one matte Majorelle night, so the lettering carries it alone. */
+.scene{position:relative;z-index:5;overflow:hidden;color:#fff;border-radius:0 0 2rem 2rem;background:var(--night)}
 .top{position:relative;z-index:2}
 .top-in{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem .75rem;padding-block:.75rem .35rem}
-.brand{display:flex;align-items:center;gap:.55rem;color:inherit;text-decoration:none;font-weight:750;font-size:1.06rem;letter-spacing:.01em}
-.brand svg{width:1.6rem;height:1.6rem;flex:none}
+/* The wordmark: her name in the title's typeface, and the range it covers set small on the same baseline. */
+.brand{display:inline-flex;align-items:baseline;gap:.5rem;padding-block:.45rem;color:inherit;text-decoration:none;line-height:1}
+.brand b{font:400 1.62rem/1 var(--serif);letter-spacing:-.01em}
+/* Arabic letters must join, so the Arabic display type is never tracked. */
+html[dir=rtl] :is(h1,.brand b,.cta h2){font-family:var(--arabic);letter-spacing:0}
+html[dir=rtl] .brand b{font-size:1.8rem}
+.brand small{font-size:.72rem;font-weight:700;letter-spacing:.18em;margin-right:-.18em;color:#B9B6E6}
 .call{display:inline-flex;align-items:center;gap:.5rem;margin-inline-start:auto;min-height:2.75rem;padding:.25rem;padding-inline-end:.95rem;border-radius:999px;color:inherit;text-decoration:none;font-weight:650;font-size:.95rem;letter-spacing:.03em;font-variant-numeric:tabular-nums}
 .langs{flex:1 1 100%;display:grid;grid-template-columns:repeat(3,1fr);padding:3px;border-radius:999px}
 .langs button{position:relative;z-index:1;border:0;background:none;color:inherit;font:inherit;font-size:.93rem;padding:.3rem .9rem;border-radius:999px;cursor:pointer;min-height:2.75rem}
@@ -46,31 +57,28 @@ a:hover{text-decoration-thickness:2px}
 .wa{display:grid;place-items:center;flex:none;width:2.15rem;height:2.15rem;border-radius:50%;background:var(--wa);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}
 .wa svg{width:1.2rem;height:1.2rem;fill:currentColor}
 /* The smallest phones (320px): brand and phone number still share one row. */
-@media (max-width:22.5rem){.top-in{column-gap:.5rem}.brand{font-size:.98rem;gap:.45rem}.brand svg{width:1.35rem;height:1.35rem}.call{font-size:.88rem;letter-spacing:.01em;padding-inline-end:.75rem;gap:.4rem}}
+@media (max-width:22.5rem){.top-in{column-gap:.5rem}.brand{gap:.4rem}.brand b{font-size:1.42rem}.call{font-size:.88rem;letter-spacing:.01em;padding-inline-end:.75rem;gap:.4rem}}
 
-/* The hero: one big glass title in the middle, its two lines of explanation, then the WhatsApp pill. */
-.hero{padding:2rem 0 2.75rem;text-align:center}
-.hero .wrap{display:grid;justify-items:center;gap:1.1rem}
-h1{margin:0;max-width:14em;font-size:clamp(2.4rem,9.6vw,4.6rem);font-weight:800;line-height:1.06;letter-spacing:-.03em;text-wrap:balance;filter:blur(0) drop-shadow(0 0 18px rgba(165,155,255,.85)) drop-shadow(0 6px 44px rgba(246,196,83,.3))}
-html[dir=rtl] h1{line-height:1.36;letter-spacing:0}
-/* impeccable-disable gradient-text: the glowing glass title is the client brief, and the only gradient text on the page. */
-/* Glass lettering: a translucent fill the scene shows through, lit from above, with a sheen that crosses it once. */
-.glass-t{color:transparent;background:linear-gradient(105deg,rgba(255,255,255,0) 40%,rgba(255,255,255,.95) 50%,rgba(255,255,255,0) 60%) 200% 0/300% 100% no-repeat,linear-gradient(180deg,#fff 0%,rgba(255,255,255,.86) 52%,rgba(222,218,255,.76) 100%);-webkit-background-clip:text;background-clip:text;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.lead{margin:0;max-width:36ch;font-size:clamp(1.05rem,2.7vw,1.25rem);color:#DEDCF9;text-wrap:balance}
-.pills{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.75rem;margin-top:.5rem}
-.join{display:inline-flex;align-items:center;gap:.8rem;padding:.45rem;padding-inline-end:1.35rem;border-radius:999px;color:#fff;text-decoration:none;text-align:start}
+/* The title card: the guide's name set large in the reader's language, what it offers, then the WhatsApp pill. */
+.hero{padding:2.5rem 0 2.75rem}
+.hero .wrap{display:grid;gap:1.75rem}
+h1{margin:0;font:400 clamp(2.6rem,12vw,6rem)/1 var(--serif);letter-spacing:-.018em;text-wrap:balance}
+html[dir=rtl] h1{font-size:clamp(2.9rem,13.5vw,5.75rem);line-height:1.32}
+.by{display:block;margin-top:.7rem;font-size:clamp(1.35rem,4.4vw,2rem);line-height:1.1;letter-spacing:0;color:#C9C6F0}
+.intro{display:grid;justify-items:start;gap:.3rem}
+.lead{margin:0;max-width:36ch;font-size:clamp(1.05rem,2.7vw,1.2rem);color:#DEDCF9}
+.badge{margin:0;font-size:.9rem;color:#B9B6E6}
+.join{display:inline-flex;align-items:center;gap:.8rem;margin-top:1.15rem;padding:.45rem;padding-inline-end:1.35rem;border-radius:999px;color:#fff;text-decoration:none;text-align:start}
 .join .wa{width:2.9rem;height:2.9rem}
 .join .wa svg{width:1.6rem;height:1.6rem}
 .join b{display:block;font-weight:700;line-height:1.35}
 .join-n{display:block;font-size:1.08rem;font-weight:650;letter-spacing:.05em;color:#E6E4FF;font-variant-numeric:tabular-nums}
-.badge{display:inline-flex;align-items:center;gap:.5rem;margin:0;padding:.45rem 1.05rem;border-radius:999px;font-size:.92rem;font-weight:600;background:rgba(255,255,255,.08)}
-.badge svg{width:.95rem;height:.95rem;flex:none}
 :is(.call,.join):hover{background:rgba(255,255,255,.2)}
 
 /* Search and categories. */
 .layout{display:grid;gap:1rem;padding-block:1.5rem 2.5rem}
 .side{display:grid;gap:.8rem;align-content:start;min-width:0}
-#q{width:100%;-webkit-appearance:none;appearance:none;font:inherit;min-height:3.1rem;padding:.7rem 1rem;padding-inline-start:2.85rem;border:1px solid var(--line);border-radius:1rem;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235A5D7C' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5'/%3E%3Cpath d='m15.5 15.5 5 5'/%3E%3C/svg%3E") no-repeat left .9rem center/1.2rem;box-shadow:0 1px 2px rgba(27,26,58,.05);color:var(--ink);caret-color:var(--maj)}
+#q{width:100%;-webkit-appearance:none;appearance:none;font:inherit;text-overflow:ellipsis;min-height:3.1rem;padding:.7rem 1rem;padding-inline-start:2.85rem;border:1px solid var(--line);border-radius:1rem;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235A5D7C' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5'/%3E%3Cpath d='m15.5 15.5 5 5'/%3E%3C/svg%3E") no-repeat left .9rem center/1.2rem;box-shadow:0 1px 2px rgba(27,26,58,.05);color:var(--ink);caret-color:var(--maj)}
 html[dir=rtl] #q{background-position:right .9rem center}
 #q::placeholder{color:var(--muted);opacity:1}
 #q:hover{border-color:var(--maj-edge)}
@@ -143,7 +151,7 @@ html[dir=rtl] .ch::after{background:linear-gradient(to left,var(--acc),transpare
 .ph{display:grid;gap:.15rem;min-width:0}
 .pn{font-weight:750;font-size:1.06rem;line-height:1.3}
 .pt{font-size:.93rem;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
-.p[open] .pt{display:block}
+.p[open] .pt{display:none}
 .pm{display:flex;flex-wrap:wrap;gap:.2rem 1rem;color:var(--muted);font-size:.86rem}
 .flag{color:var(--har);font-weight:600}
 i,.pn,.refs a{unicode-bidi:isolate;unicode-bidi:plaintext}
@@ -189,7 +197,14 @@ html[dir=rtl] .pn{text-align:right}
 .warn{padding-bottom:1.3rem;margin-bottom:.6rem;border-bottom:1px solid rgba(255,255,255,.16)}
 .warn h2{display:flex;align-items:center;gap:.5rem;margin:0 0 .35rem;font-size:1.05rem;color:#FFC2BA}
 .warn p{margin:0;color:#fff;font-size:1.02rem}
+.warn p+p{margin-top:.7rem;color:#DEDCF9;font-size:.96rem}
 .foot .muted{color:#B9B6E6}
+/* Closing invitation to join Khadija's team, before the health warning. */
+.cta{display:grid;justify-items:start;gap:.5rem;padding-bottom:1.75rem;margin-bottom:1rem;border-bottom:1px solid rgba(255,255,255,.16)}
+.cta h2{margin:0;font:400 clamp(2rem,7vw,3rem)/1.15 var(--serif);color:#fff;text-wrap:balance}
+html[dir=rtl] .cta h2{line-height:1.45}
+.foot .cta p{margin:0;max-width:46ch;color:#DEDCF9;font-size:1.06rem}
+.cta .join{margin-top:.75rem}
 
 /* Floating buttons: search bottom-left (phones only), WhatsApp bottom-right, the same side in every language. */
 .fab,.wa-fab{position:fixed;z-index:6;bottom:calc(1rem + env(safe-area-inset-bottom,0px));width:3.5rem;height:3.5rem;border:0;border-radius:50%;display:grid;place-items:center;color:#fff;cursor:pointer}
@@ -200,11 +215,10 @@ html[dir=rtl] .pn{text-align:right}
 .wa-fab:hover{background:var(--wa-deep)}
 .wa-fab svg{width:1.85rem;height:1.85rem;fill:currentColor}
 
-/* Motion: the title materialises once, its sheen crosses once; everything else answers a touch. */
+/* Motion: the title settles into focus once, like ink; everything else answers a touch. */
 @media (prefers-reduced-motion:no-preference){
 html{scroll-behavior:smooth}
-h1{animation:materialise 1s var(--ease) both}
-.glass-t{animation:sheen 1.6s .45s cubic-bezier(.3,.6,.3,1) both}
+h1{animation:settle 1.1s var(--ease) both}
 .langs button,#cats button,.btn,.act,.ask,.fab,.wa-fab,.call,.join{transition:transform .12s var(--ease),background-color .15s,border-color .15s,color .15s,box-shadow .2s}
 :is(.langs button,#cats button,.btn,.act,.ask,.fab,.wa-fab,.call,.join):active{transform:scale(.96)}
 .p{transition:box-shadow .35s var(--ease)}
@@ -215,15 +229,13 @@ details[open]::details-content{block-size:auto;opacity:1;transition:block-size .
 .fab:not([hidden]){animation:rise .3s var(--ease)}
 }
 @media (prefers-reduced-motion:no-preference) and (hover:hover){.p>summary:hover .pic img{transform:scale(1.05)}}
-@keyframes materialise{from{opacity:0;transform:translateY(.35em) scale(.98);filter:blur(12px) drop-shadow(0 0 0 rgba(165,155,255,0)) drop-shadow(0 6px 44px rgba(246,196,83,0))}}
-@keyframes sheen{from{background-position:200% 0,0 0}to{background-position:-100% 0,0 0}}
+@keyframes settle{from{opacity:0;transform:translateY(.12em);filter:blur(6px)}}
 @keyframes rise{from{opacity:0;transform:translateY(.6rem)}}
 ::view-transition-old(root),::view-transition-new(root){animation-duration:.25s}
 
 @media (min-width:40rem){
 .top-in{flex-wrap:nowrap}
 .langs{flex:0 0 auto;display:flex}
-html[dir=ltr] .pills .join{order:2}
 .grid{grid-template-columns:repeat(auto-fill,minmax(14.5rem,1fr));gap:1rem}
 .p>summary{grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:.75rem .4rem;padding:.5rem .5rem 1rem}
 .p>summary>.pic{grid-column:1/-1}
@@ -235,7 +247,7 @@ html[dir=ltr] .pills .join{order:2}
 .p[open]>summary::after{margin:0}
 }
 @media (min-width:52rem){
-.hero{padding:3rem 0 4rem}
+.hero{padding:3.25rem 0 3.75rem}
 .p[open]>.pb{padding-inline-start:14.6rem;max-width:58rem}
 }
 /* Wide screens: the bar stays at the top, clear over the scene and frosted once products scroll under it. */
@@ -249,6 +261,10 @@ html[dir=ltr] .pills .join{order:2}
 .top.solid .langs button:hover,.top.solid .call:hover{background:rgba(59,54,176,.08)}
 .top.solid .langs button[aria-pressed=true]{background:var(--maj);color:#fff}
 .top.solid :focus-visible{outline-color:var(--maj)}
+.top.solid .brand small{color:var(--muted)}
+/* The title at the reading start; what the guide offers and the WhatsApp pill beside it. */
+.hero{padding:3.75rem 0 4.5rem}
+.hero .wrap{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:end;column-gap:clamp(2.5rem,5vw,5rem)}
 .layout{grid-template-columns:18rem minmax(0,1fr);align-items:start;gap:2rem;padding-top:2rem}
 .side{position:sticky;top:5.5rem;max-height:calc(100vh - 6.5rem);overflow-y:auto;scrollbar-width:thin;padding:.3rem;margin:-.3rem}
 #cats{flex-direction:column;gap:2px;overflow:visible;margin:0;padding:.35rem;background:#fff;border-radius:1rem;box-shadow:var(--lift)}
@@ -268,8 +284,6 @@ html[dir] #cats{-webkit-mask-image:none;mask-image:none}
 @media (prefers-contrast:more){
 .glass,.fab{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--night);box-shadow:inset 0 0 0 2px #fff}
 .glass::before{display:none}
-.glass-t{background:none;color:#fff}
-h1{filter:none}
 .p,.how{box-shadow:0 0 0 2px var(--ink)}
 .top.solid{background:var(--paper);-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:0 2px 0 var(--ink)}
 .top.solid .glass{box-shadow:inset 0 0 0 2px var(--ink)}
@@ -298,9 +312,7 @@ h1{filter:none}
 <header class="scene">
 <div class="top">
 <div class="wrap top-in">
-<a class="brand" href="#">
-<svg viewBox="0 0 32 32" aria-hidden="true"><g fill="currentColor"><rect x="8" y="8" width="16" height="16"/><rect x="8" y="8" width="16" height="16" transform="rotate(45 16 16)"/></g></svg>
-<span data-t="title">Khadija DXN</span></a>
+<a class="brand" href="#"><b data-t="brand">خديجة</b> <small>DXN</small></a>
 <a class="call glass wa-link" data-a="waLabel" href="https://wa.me/212690977524" target="_blank" rel="noopener"><span class="wa"><svg aria-hidden="true"><use href="#i-wa"/></svg></span><span dir="ltr">0690977524</span></a>
 <div class="langs glass" role="group" aria-label="Langue / اللغة">
 <button type="button" data-l="fr" lang="fr">Français</button>
@@ -311,11 +323,11 @@ h1{filter:none}
 </div>
 <div class="hero">
 <div class="wrap">
-<h1><span class="glass-t" data-t="h1">دليل خديجة لمنتجات DXN</span></h1>
-<p class="lead" data-t="lead">لكل منتج: مكوناته، وما تقوله الأبحاث العلمية فعلًا عن هذه المكونات، وكيفية استعماله بحذر.</p>
-<div class="pills">
+<h1 data-t="h1">دليل خديجة لمنتجات&nbsp;DXN</h1>
+<div class="intro">
+<p class="lead" data-t="lead">اكتشف ما يمكن أن يقدّمه لك كل منتج من DXN: مكوناته، وما تقوله الدراسات عن هذه المكونات، وطريقة استعماله الصحيحة.</p>
+<p class="badge" data-t="indepShort">دليل مستقل وغير رسمي</p>
 <a class="join glass wa-link" href="https://wa.me/212690977524" target="_blank" rel="noopener"><span class="wa"><svg aria-hidden="true"><use href="#i-wa"/></svg></span><span><b data-t="join">للانضمام إلى فريق خديجة DXN</b><span class="join-n" dir="ltr">0690977524</span></span></a>
-<p class="badge glass"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="currentColor"><rect x="8" y="8" width="16" height="16"/><rect x="8" y="8" width="16" height="16" transform="rotate(45 16 16)"/></g></svg><span data-t="indepShort">دليل مستقل وغير رسمي</span></p>
 </div>
 </div>
 </div>
@@ -338,7 +350,9 @@ h1{filter:none}
 </main>
 <footer class="foot">
 <div class="wrap">
-<div class="warn"><h2><svg class="ico" aria-hidden="true"><use href="#i-warn"/></svg><span data-t="discTitle"></span></h2><p data-t="disc"></p></div>
+<div class="cta"><h2 data-t="ctaTitle"></h2><p data-t="ctaText"></p>
+<a class="join glass wa-link" href="https://wa.me/212690977524" target="_blank" rel="noopener"><span class="wa"><svg aria-hidden="true"><use href="#i-wa"/></svg></span><span><b data-t="join"></b><span class="join-n" dir="ltr">0690977524</span></span></a></div>
+<div class="warn"><h2><svg class="ico" aria-hidden="true"><use href="#i-warn"/></svg><span data-t="discTitle"></span></h2><p data-t="disc"></p><p data-t="fx"></p></div>
 <p data-t="method"></p>
 <p class="muted"><span data-t="srcTitle"></span>
 <a href="https://www.dxn2u.com/product/products.php?cat_id=HDS" target="_blank" rel="noopener">dxn2u.com (HDS)</a>,
@@ -378,15 +392,22 @@ const C = {
 
 // Interface text.
 const U = {
-  title: T("Khadija DXN", "Khadija DXN", "Khadija DXN"),
-  h1: T("Le guide des produits DXN par Khadija", "دليل خديجة لمنتجات DXN", "الدليل ديال خديجة لمنتوجات DXN"),
+  title: T("Khadija DXN", "خديجة DXN", "خديجة DXN"),
+  // The wordmark and the big title. Arabic ones are set in Rakkas: no vowel marks, its font file has none.
+  brand: T("Khadija", "خديجة", "خديجة"),
+  h1: T("Le guide des produits&nbsp;DXN <span class=\"by\">par Khadija</span>", "دليل خديجة لمنتجات&nbsp;DXN", "الدليل ديال خديجة لمنتوجات&nbsp;DXN"),
   // Join Khadija’s team on WhatsApp: pill text, the ready message the chat opens with, and the label of the icon-only buttons.
   join: T("Rejoindre l’équipe de Khadija chez DXN", "للانضمام إلى فريق خديجة DXN", "دخل لفريق خديجة فـ DXN"),
   waMsg: T("Salam Khadija, je souhaite rejoindre ton équipe DXN.", "السلام عليكم خديجة، أرغب في الانضمام إلى فريقك في DXN.", "السلام خديجة، بغيت ندخل للفريق ديالك فـ DXN."),
   waLabel: T("Écrire à Khadija sur WhatsApp : 0690977524", "راسل خديجة على واتساب: 0690977524", "كتب لخديجة فالواتساب: 0690977524"),
-  lead: T("Pour chaque produit : ce qu’il contient, ce que la recherche scientifique dit vraiment de ses ingrédients, et comment l’utiliser prudemment.",
-          "لكل منتج: مكوناته، وما تقوله الأبحاث العلمية فعلًا عن هذه المكونات، وكيفية استعماله بحذر.",
-          "على كل منتوج: شنو فيه، شنو كتقول الأبحاث العلمية بصح على المكونات ديالو، وكيفاش تستعملو بلا ما تخاطر."),
+  lead: T("Découvrez ce que chaque produit DXN peut vous apporter : ses ingrédients, ce que disent les études sur ces ingrédients, et la bonne façon de l’utiliser.",
+          "اكتشف ما يمكن أن يقدّمه لك كل منتج من DXN: مكوناته، وما تقوله الدراسات عن هذه المكونات، وطريقة استعماله الصحيحة.",
+          "شوف شنو يقدر يعطيك كل منتوج ديال DXN: شنو فيه، شنو كتقول الدراسات على المكونات ديالو، وكيفاش تستعملو مزيان."),
+  // Closing invitation in the footer, above the health warning.
+  ctaTitle: T("Envie d’essayer DXN ?", "مستعد لتجربة DXN؟", "واجد تجرب DXN؟"),
+  ctaText: T("Une question sur un produit, envie de commander ou de rejoindre DXN ? Écrivez à Khadija sur WhatsApp : elle vous guide pas à pas.",
+             "سؤال عن منتج، أو رغبة في الطلب أو الانضمام إلى DXN؟ راسل خديجة على واتساب وسترافقك خطوة بخطوة.",
+             "عندك سؤال على شي منتوج، ولا بغيتي تطلب ولا تدخل لـ DXN؟ كتب لخديجة فالواتساب وهي تعاونك خطوة بخطوة."),
   legendTitle: T("Chaque affirmation porte un symbole qui indique la solidité de la preuve. Touchez une source pour ouvrir l’étude.",
                  "كل معلومة مرفقة برمز يبيّن قوة الدليل. اضغط على المصدر لفتح الدراسة.",
                  "كل معلومة معاها رمز كيبين شحال الدليل قوي. كليكي على المصدر باش تحل الدراسة."),
@@ -403,7 +424,7 @@ const U = {
   indepShort: T("Guide indépendant, non officiel", "دليل مستقل وغير رسمي", "دليل مستقل، ماشي رسمي"),
   legendBtn: T("Que signifient les symboles ?", "ماذا تعني رموز قوة الدليل؟", "شنو كيعنيو الرموز؟"),
   searchLabel: T("Chercher un produit", "البحث عن منتج", "قلّب على منتوج"),
-  searchPh: T("Ex. spiruline, café, HF001", "مثال: سبيرولينا، قهوة، HF001", "مثلا: سبيرولينا، قهوة، HF001"),
+  searchPh: T("Ex. spiruline, café", "مثال: سبيرولينا، قهوة", "مثلا: سبيرولينا، قهوة"),
   all: T("Tout", "الكل", "كلشي"),
   showAll: T("Afficher tous les produits", "عرض كل المنتجات", "شوف كاع المنتوجات"),
   catsLabel: T("Catégories", "الفئات", "الأصناف"),
@@ -412,7 +433,7 @@ const U = {
   empty: T("Aucun produit ne correspond. Essayez un autre mot, par exemple « reishi » ou « thé ».",
            "لا يوجد منتج مطابق. جرّب كلمة أخرى، مثل «ريشي» أو «شاي».",
            "ماكاين حتى منتوج بحال هادشي. جرب كلمة أخرى، بحال «ريشي» ولا «أتاي»."),
-  hBen: T("Bienfaits généraux", "الفوائد العامة", "الفوايد العامة"),
+  hBen: T("Ce qu’il peut vous apporter", "ماذا يمكن أن يقدّم لك", "شنو يقدر يعطيك"),
   benNote: T("En bref. Le détail et la force des preuves sont plus bas.", "باختصار. التفاصيل وقوة الدليل في الأسفل.", "باختصار. التفاصيل وشحال الدليل قوي لتحت."),
   hIng: T("Ingrédients", "المكونات", "المكونات"),
   hSci: T("Ce que dit la recherche", "ماذا تقول الأبحاث", "شنو كتقول الأبحاث"),
@@ -442,6 +463,10 @@ const U = {
   disc: T("Les compléments alimentaires ne sont pas des médicaments. Les produits présentés ici ne sont pas destinés à diagnostiquer, traiter, guérir ou prévenir une maladie. Ce site informe ; il ne remplace pas l’avis d’un médecin ou d’un pharmacien. N’arrêtez jamais un traitement médical pour le remplacer par un complément.",
           "المكملات الغذائية ليست أدوية. المنتجات المعروضة هنا غير مخصّصة لتشخيص أي مرض أو علاجه أو شفائه أو الوقاية منه. هذا الموقع للمعلومة فقط ولا يعوّض استشارة الطبيب أو الصيدلي. لا توقف أبدًا علاجًا طبيًا لتعويضه بمكمّل غذائي.",
           "المكملات الغذائية ماشي دوا. المنتوجات اللي هنا ماشي باش تعرف بيها شي مرض، ولا تداويه، ولا تبرا منو، ولا تحمي منو. هاد الموقع غير باش تعرف، وماكيعوضش الطبيب ولا الفرماسيان. عمرك ما تحبس الدوا ديال الطبيب باش تبدلو بشي مكمل."),
+  // Side effects in general, under the warning at the very end of the page. Each product's own precautions close its card.
+  fx: T("Au début, certaines personnes ont de légers troubles digestifs (ballonnements, gaz), surtout avec les produits riches en fibres ; ils passent souvent en quelques jours. Arrêtez et consultez un médecin en cas d’éruption ou de gonflement, de jaunissement de la peau ou des yeux, d’urines foncées ou de saignements inhabituels.",
+        "في البداية، قد يشعر بعض الناس باضطرابات هضمية خفيفة (انتفاخ أو غازات)، خاصة مع المنتجات الغنية بالألياف، وغالبًا ما تزول خلال أيام. توقف واستشر الطبيب عند ظهور طفح جلدي أو تورّم، أو اصفرار الجلد أو العينين، أو بول داكن، أو نزيف غير معتاد.",
+        "فالبداية، شي ناس كيحسو بشوية ديال النفخة ولا الريح فالكرش، خصوصًا مع المنتوجات اللي فيها الألياف، وغالبًا كيدوزو فشي أيام. حبس وسير عند الطبيب إلا طلعو ليك حبوب فالجلد ولا شي نفخة، ولا صفار فالجلد ولا فالعينين، ولا البول غامق، ولا شي دم ماشي عادي."),
   method: T("Méthode : les noms, formats et ingrédients viennent du catalogue officiel dxn2u.com et de la boutique officielle eWorld (Maroc), consultés le 10 décembre 2026. Chaque affirmation santé renvoie à une source vérifiée (PubMed/NCBI, NIH, OMS, EFSA, MSKCC). Les compositions peuvent changer : l’étiquette du produit fait foi.",
             "المنهجية: الأسماء والأحجام والمكونات مأخوذة من الكتالوج الرسمي dxn2u.com ومن متجر eWorld الرسمي (المغرب) بتاريخ 10 دجنبر 2026. كل معلومة صحية مرفقة بمصدر تم التحقق منه (PubMed/NCBI، المعاهد الوطنية للصحة الأمريكية، منظمة الصحة العالمية، EFSA، MSKCC). قد تتغير التركيبات، والمرجع النهائي هو ملصق المنتج.",
             "كيفاش خدمنا: السميات والأحجام والمكونات جبناهم من الكتالوج الرسمي dxn2u.com ومن الحانوت الرسمي eWorld ديال المغرب، نهار 10 دجنبر 2026. كل معلومة على الصحة معاها مصدر متشيكي (PubMed/NCBI، NIH، منظمة الصحة العالمية، EFSA، MSKCC). المكونات تقدر تتبدل، والكلمة الأخيرة للي مكتوب على العلبة."),
@@ -1086,11 +1111,12 @@ sunscreen: {
 
 // General benefits, in plain words. B: per ingredient (key of M), worded no stronger than that ingredient's evidence above.
 // G: per product, what it is good for in daily use, for products whose ingredients have no studied health effect.
+// A product's first line is the one its closed card shows, so each list starts with what the product does.
 const B = {
   spirulina: [T("Peut aider à baisser un peu le cholestérol et la tension (plusieurs études chez l’humain).", "قد تساعد على خفض الكوليسترول والضغط قليلًا (عدة دراسات على البشر).", "تقدر تعاون تنقص شوية من الكوليسترول والضغط (بزاف ديال الدراسات على الناس)."),
               T("Riche en protéines ; peut aider un peu à perdre du poids, surtout en cas d’obésité.", "غنية بالبروتين، وقد تساعد قليلًا على إنقاص الوزن، خاصة عند السمنة.", "فيها بزاف ديال البروتين، وتقدر تعاون شوية فنقصان الوزن، خصوصًا عند السمنة.")],
-  ganoderma: [T("Champignon traditionnel d’Asie, utilisé pour le bien-être général et la vitalité.", "فطر تقليدي في آسيا، يُستعمل للصحة العامة والحيوية.", "فطر تقليدي فآسيا، كيتستعمل للصحة العامة والنشاط."),
-              T("Peut aider contre la fatigue et soutenir certaines défenses immunitaires (petites études).", "قد يساعد على تخفيف التعب ودعم بعض مؤشرات المناعة (دراسات صغيرة).", "يقدر يعاون على العيا ويقوي شي مؤشرات ديال المناعة (دراسات صغار).")],
+  ganoderma: [T("Peut aider contre la fatigue et soutenir certaines défenses immunitaires (petites études).", "قد يساعد على تخفيف التعب ودعم بعض مؤشرات المناعة (دراسات صغيرة).", "يقدر يعاون على العيا ويقوي شي مؤشرات ديال المناعة (دراسات صغار)."),
+              T("Champignon traditionnel d’Asie, utilisé pour le bien-être général et la vitalité.", "فطر تقليدي في آسيا، يُستعمل للصحة العامة والحيوية.", "فطر تقليدي فآسيا، كيتستعمل للصحة العامة والنشاط.")],
   cordyceps: [T("Peut améliorer l’endurance à l’effort, surtout chez les personnes âgées (petites études).", "قد يحسّن القدرة على المجهود البدني، خاصة لدى كبار السن (دراسات صغيرة).", "يقدر يحسن القدرة على المجهود، خصوصًا عند الكبار فالسن (دراسات صغار)."),
               T("Peut soutenir l’immunité (petites études).", "قد يدعم المناعة (دراسات صغيرة).", "يقدر يقوي المناعة (دراسات صغار).")],
   hericium: [T("Peut soutenir la mémoire et la concentration avec l’âge (petites études).", "قد يدعم الذاكرة والتركيز مع التقدم في السن (دراسات صغيرة).", "يقدر يعاون الذاكرة والتركيز مع الكبر (دراسات صغار)."),
@@ -1741,7 +1767,6 @@ const all3 = v => v == null ? "" : typeof v === "string" ? v : [v.fr, v.ar, v.dj
 // Search key: no tags, no case, no accents or Arabic diacritics (NFD also turns أ إ آ ئ ؤ into ا ي و), common letter variants merged.
 const norm = s => s.replace(/<[^>]+>/g, " ").toLowerCase().normalize("NFD").replace(/\p{M}/gu, "")
   .replace(/ة/g, "ه").replace(/[ىی]/g, "ي").replace(/ک/g, "ك").replace(/ـ/g, "");
-const first = s => { const m = s.match(/^[\s\S]*?[.!?؟](?=\s|$)/); return m ? m[0] : s; };
 const href = v => typeof v === "number" ? "https://pubmed.ncbi.nlm.nih.gov/" + v + "/"
   : /^https?:/.test(v) ? v : "https://pubmed.ncbi.nlm.nih.gov/?term=" + encodeURIComponent(v);
 const link = (url, label) => `<a href="${url}" target="_blank" rel="noopener">${label}</a>`;
@@ -1780,17 +1805,16 @@ function safety(p) {
   return html ? `<h3>${tx(U.hSafe)}</h3>` + html : "";
 }
 
-// The inside of a card. Built only when the card is first opened: closed cards are most of the page.
+// The inside of a card: what it is and what it can do first, its precautions last. Built only when the card is first opened: closed cards are most of the page.
 function body(p) {
-  const o = tx(p.o), rest = o.slice(first(o).length).trim();
   const codes = p.k.split(" ").filter(Boolean).map(k => link("https://eworld.dxn2u.com/products/detail/?prdcd=" + k, k)).join(" ");
-  return `${rest ? `<p>${rest}</p>` : ""}
+  return `<p>${tx(p.o)}</p>
 <h3>${tx(U.hBen)}</h3><ul class="ben">${benefits(p).map(b => `<li>${ico("check")}<span>${tx(b)}</span></li>`).join("")}</ul><p class="mw">${tx(U.benNote)}</p>
 <h3>${tx(U.hIng)}</h3><p>${tx(p.i)}</p>
 <h3>${tx(U.hSci)}</h3>${research(p)}
 <h3>${tx(U.hUse)}</h3><p>${tx(p.u)}</p>
-${safety(p)}
 <p class="src">${p.ma === 0 ? tx(U.avail0) : tx(U.avail1) + " " + codes} ${link("https://www.dxn2u.com/product/products.php?cat_id=" + C[p.c][1], tx(U.srcCat))}</p>
+${safety(p)}
 <p class="dsc">${tx(U.discShort)}</p>
 <div class="acts"><a class="ask" href="${WA + encodeURIComponent(tx(U.askMsg).replace("{n}", p.n))}" target="_blank" rel="noopener">${waIco}${tx(U.ask)}</a>
 <button type="button" class="act" data-do="share">${ico("share")}<span aria-live="polite">${tx(U.share)}</span></button>
@@ -1799,7 +1823,7 @@ ${safety(p)}
 
 function card(p, open) {
   return `<details class="p c-${p.c}" id="p-${p.id}"${open ? " open" : ""}>
-<summary>${pic(p)}<span class="ph"><span class="pn">${p.n}</span><span class="pt">${first(tx(p.o))}</span><span class="pm"><span>${tx(p.p)}</span>${p.ma === 0 ? `<span class="flag">${tx(U.notMA)}</span>` : ""}</span></span></summary>
+<summary>${pic(p)}<span class="ph"><span class="pn">${p.n}</span><span class="pt">${tx(benefits(p)[0])}</span><span class="pm"><span>${tx(p.p)}</span>${p.ma === 0 ? `<span class="flag">${tx(U.notMA)}</span>` : ""}</span></span></summary>
 <div class="pb">${open ? body(p) : ""}</div></details>`;
 }
 
@@ -1955,7 +1979,6 @@ go();
   console.assert(norm("Thé Spiruline") === "the spiruline", "norm: French accents");
   console.assert(norm("أتاي") === norm("اتاي") && norm("قهوة") === "قهوه", "norm: Arabic variants");
   console.assert(norm("مسئول مؤمن یک") === "مسيول مومن يك", "norm: hamza seats and Persian letters");
-  console.assert(first("Un. Deux 4,5 g.") === "Un.", "first sentence");
   const full = v => !!(v && v.fr && v.ar && v.dj);
   const ids = new Set(), codes = new Set();
   Object.keys(M).forEach(id => {
